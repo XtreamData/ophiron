@@ -1,0 +1,12 @@
+Ophiron (Ophiron Web Studio and Ophiron Ops Center)
+Copyright 2026 Panton Data
+
+Ophiron is licensed under the Elastic License 2.0 (see LICENSE).
+
+Ophiron is built on the Talend Open Studio and Talaxie Open Studio components and frameworks:
+  - Talend Open Studio, Copyright Talend, licensed under the Apache License 2.0.
+  - Talaxie Open Studio, the community continuation of Talend Open Studio, licensed under the Apache License 2.0.
+Talend is a trademark of its owner; Ophiron is not made or endorsed by Talend.
+
+The third-party libraries each release ships, with their versions and licences, are shown in the applications under
+About > Licenses.

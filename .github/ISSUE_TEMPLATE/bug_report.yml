@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in Ophiron Web Studio or Ops Center does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting. Please never paste passwords, keys or customer data. For a security weakness, do not open an issue: see SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: User menu > About (for example Web Studio 0.71.2, Ops Center 0.37.0)
+    validations:
+      required: true
+  - type: dropdown
+    id: app
+    attributes:
+      label: Where
+      options: [Web Studio, Ops Center, Job Engine, Installation or update, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open the job ...\n2. Press Run ..."
+  - type: textarea
+    id: log
+    attributes:
+      label: Log lines
+      description: The job's log, or `docker compose logs server` on the server around the time it happened
+      render: text
+  - type: input
+    id: env
+    attributes:
+      label: Server and browser
+      placeholder: Ubuntu 24.04, Docker 27, Chrome 131
