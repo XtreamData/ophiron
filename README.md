@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/ophiron-icon.svg" alt="Ophiron" width="112"></p>
+
 # Ophiron
 
 Design, version and run data integration jobs in the browser, as a team, with a controlled path from design to
