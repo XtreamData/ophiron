@@ -5,6 +5,12 @@
 Design, version and run data integration jobs in the browser, as a team, with a controlled path from design to
 production.
 
+Ophiron is two applications, shipped and installed together:
+
+- **Ophiron Web Studio**, where designers build, test and version jobs.
+- **Ophiron Ops Center**, where released jobs are deployed, scheduled and watched, and where users, projects and
+  settings are managed.
+
 **Coming soon: the first public release, 2026.12-GA.** © 2026 Panton Data.
 
 ![A job open in Ophiron Web Studio: the project's jobs on the left, the job's flow on the canvas](docs/images/web-studio-job.png)
@@ -15,25 +21,30 @@ Ophiron Web Studio is a web-based designer for data integration jobs. You draw a
 databases, cloud storage and APIs, transform and join the data, and write it where it needs to go. Ophiron turns the
 job into Java, runs it on a Job Engine and shows the rows flowing through each link as it runs.
 
-Ophiron has two applications that work as one:
-
-- **Ophiron Web Studio**, where designers build, test and version jobs.
-- **Ophiron Ops Center**, where operators deploy released jobs to environments such as DEV, QA and PROD, schedule
-  them, chain them in execution plans and watch every run. It also manages users, projects, Job Engines and settings.
-
-What it does:
-
 - **A visual designer** with more than 700 components for files, databases, cloud storage, messaging, APIs and
   orchestration, a tMap editor, schemas, contexts and routines.
 - **Teamwork:** several people in the same projects, with roles, edit locks, full history and automatic versions
   (Draft, Release candidate, Released).
-- **Runs anywhere:** Job Engines on Linux, Windows or in Docker, added and updated from the Ops Center. They keep
-  running while the studio cannot be reached.
-- **Production ready:** schedules, retries, time limits, email alerts, execution plans and an audit trail of who did
-  what.
-- **Secure by default:** two-step sign-in, single sign-on with OpenID Connect, encrypted passwords and HTTPS set-ups.
+- **Testing as you build:** run a job from the canvas and follow its log and row counts live.
 
 It can also import existing Talend Open Studio and Talaxie projects.
+
+## What is Ophiron Ops Center
+
+Ophiron Ops Center runs the jobs that Web Studio releases, and is where an installation is managed. People sign in to
+both applications with the same account.
+
+- **Environments:** deploy a released job to DEV, QA or PROD with its own values for each, and roll back to an earlier
+  version.
+- **Schedules and execution plans:** run jobs at set times in any time zone, or chain several into a plan drawn as a
+  flow, with what happens when one succeeds or fails.
+- **Monitoring:** every run with its log and history, retries and time limits when a run fails, and alerts by email.
+- **Job Engines:** the programs that run the jobs, on Linux, Windows or in Docker, added, updated and watched from
+  here. They keep running while the studio cannot be reached.
+- **Administration:** users, roles, projects, components and settings in one place, with an audit trail of who did
+  what in both applications.
+
+Both applications have two-step sign-in, single sign-on with OpenID Connect and encrypted passwords.
 
 ## What problem does it solve
 
@@ -61,7 +72,7 @@ production work needs:
 
 ## Install
 
-Ophiron runs from ready-made Docker images on a Linux server. The [installation guide](docs/install.md) lists what you
+Web Studio and Ops Center are installed together, from ready-made Docker images, on one Linux server. The [installation guide](docs/install.md) lists what you
 need; the install files and the step-by-step guide arrive here with 2026.12-GA. To hear when it is out, watch this
 repository (**Watch > Custom > Releases**).
 
