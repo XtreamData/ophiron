@@ -34,6 +34,8 @@ It can also import existing Talend Open Studio and Talaxie projects.
 Ophiron Ops Center runs the jobs that Web Studio releases, and is where an installation is managed. People sign in to
 both applications with the same account.
 
+![The Operations page of Ophiron Ops Center: the jobs deployed to PROD with their schedules, last run and last 14 runs](docs/images/ops-center-operations.png)
+
 - **Environments:** deploy a released job to DEV, QA or PROD with its own values for each, and roll back to an earlier
   version.
 - **Schedules and execution plans:** run jobs at set times in any time zone, or chain several into a plan drawn as a
@@ -43,6 +45,10 @@ both applications with the same account.
   here. They keep running while the studio cannot be reached.
 - **Administration:** users, roles, projects, components and settings in one place, with an audit trail of who did
   what in both applications.
+
+![An execution plan in Ophiron Ops Center: four jobs linked into a flow](docs/images/ops-center-execution-plan.png)
+
+*The screenshots show sample jobs and sample runs.*
 
 Both applications have two-step sign-in, single sign-on with OpenID Connect and encrypted passwords.
 
